@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Security System</title>
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+  background: #020503;
+  color: #00ff66;
+  font-family: monospace;
+  text-align: center;
+  padding: 20px;
+  margin: 0;
+}
+
+h2 {
+  text-shadow: 0 0 12px #00ff66;
+}
+
+#terminal {
+  text-align: left;
+  border: 1px solid #00ff66;
+  padding: 15px;
+  min-height: 220px;
+  line-height: 2;
+  font-size: 13px;
+  box-shadow: 0 0 15px #00ff6644;
+  overflow-wrap: anywhere;
+}
+
+button {
+  margin-top: 25px;
+  padding: 16px 25px;
+  background: #00ff66;
+  color: black;
+  border: none;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: .5;
+}
+
+#scare {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  background: #000;
+  color: red;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+#scare.active {
+  display: flex;
+  animation: f
+
